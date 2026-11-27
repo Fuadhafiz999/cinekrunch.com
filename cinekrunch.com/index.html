@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>CineKrunch has moved</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              cinekrunch: "#c10007",
+            },
+            fontFamily: {
+              sans: ["Inter", "Arial", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body
+    class="min-h-screen bg-[#080808] text-white flex items-center justify-center px-6"
+  >
+    <main class="w-full max-w-2xl text-center">
+      <!-- Brand -->
+      <div class="mb-10">
+        <img
+          src="./assets/logo.png"
+          alt="CineKrunch Logo"
+          draggable="false"
+          class="w-96 mx-auto"
+        />
+      </div>
+
+      <!-- Main Card -->
+      <div
+        class="relative overflow-hidden rounded-3xl border border-white/10 bg-white/[0.035] px-7 py-10 shadow-2xl sm:px-12 sm:py-14"
+      >
+        <!-- Subtle red glow -->
+        <div
+          class="pointer-events-none absolute -top-32 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-cinekrunch/10 blur-3xl"
+        ></div>
+
+        <div class="relative">
+          <!-- Status -->
+          <div
+            class="mb-7 inline-flex items-center gap-2 rounded-full border border-cinekrunch/30 bg-cinekrunch/10 px-4 py-2 text-sm font-medium text-red-300"
+          >
+            <span class="h-2 w-2 rounded-full bg-cinekrunch"></span>
+            We've moved
+          </div>
+
+          <!-- Heading -->
+          <h1
+            class="text-4xl font-bold leading-tight tracking-tight sm:text-5xl"
+          >
+            CineKrunch has a
+            <span class="text-cinekrunch">new home.</span>
+          </h1>
+
+          <!-- Description -->
+          <p
+            class="mx-auto mt-6 max-w-lg text-base leading-7 text-gray-400 sm:text-lg"
+          >
+            We've moved CineKrunch to a new domain. You can now find us at
+            <span class="font-semibold text-white">cinekrunch.xyz</span>.
+          </p>
+
+          <!-- Domain -->
+          <div
+            class="mx-auto mt-8 inline-flex items-center gap-3 rounded-xl border border-white/10 bg-black/30 px-5 py-3"
+          >
+            <span class="flex h-2 w-2 rounded-full bg-cinekrunch"></span>
+            <span class="font-semibold text-white"> cinekrunch.xyz </span>
+          </div>
+
+          <!-- CTA -->
+          <div class="mt-9">
+            <a
+              href="https://cinekrunch.xyz"
+              target="_blank"
+              class="inline-flex items-center justify-center gap-2 rounded-xl bg-cinekrunch px-7 py-3.5 text-sm font-bold text-white shadow-lg shadow-cinekrunch/20 transition duration-200 hover:bg-red-700 hover:shadow-cinekrunch/30 active:scale-[0.98]"
+            >
+              Visit CineKrunch
+
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="h-4 w-4"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+                stroke-width="2"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  d="M5 12h14m-6-6 6 6-6 6"
+                />
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Social Links -->
+      <div class="mt-10 flex items-center justify-center gap-3">
+        <!-- Facebook -->
+        <a
+          href="https://www.facebook.com/cinekrunch"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Facebook"
+          class="group flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-gray-400 transition hover:border-cinekrunch/40 hover:bg-cinekrunch hover:text-white"
+        >
+          <svg class="h-5 w-5" fill="currentColor" viewBox="0 0 24 24">
+            <path
+              d="M14 8h3V4h-3c-3.31 0-5 1.69-5 5v3H6v4h3v8h4v-8h3l1-4h-4V9c0-.66.34-1 1-1z"
+            />
+          </svg>
+        </a>
+
+        <!-- Instagram -->
+        <a
+          href="https://instagram.com/cinekrunch"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram"
+          class="group flex h-11 w-11 items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-gray-400 transition hover:border-cinekrunch/40 hover:bg-cinekrunch hover:text-white"
+        >
+          <svg
+            class="h-5 w-5"
+            fill="none"
+            viewBox="0 0 24 24"
+            stroke="currentColor"
+            stroke-width="2"
+          >
+            <rect x="3" y="3" width="18" height="18" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle
+              cx="17.5"
+              cy="6.5"
+              r="0.75"
+              fill="currentColor"
+              stroke="none"
+            />
+          </svg>
+        </a>
+      </div>
+
+      <!-- Footer -->
+      <p class="mt-7 text-sm text-gray-600">Follow CineKrunch for updates.</p>
+    </main>
+  </body>
+</html>
